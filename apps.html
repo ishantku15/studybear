@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- Primary SEO Meta Tags -->
-    <title>Physics Walllah - StudyBear Apps (studybear.site)</title>
-    <meta name="title" content="Physics Walllah - StudyBear Apps (studybear.site)">
-    <meta name="description" content="Access Physics Walllah directly from studybear.site. Your trusted gateway to JEE, NEET, and Board exam resources.">
-    <meta name="keywords" content="studypanda, studybee, asmultiverse, ved study, delta study, pwthor, studybear, studybear.site, Physics Walllah, pw app, JEE, NEET, live lectures, no daily key generation">
+    <title>StudyBear Apps - Physics Walllah & NT (studybear.site)</title>
+    <meta name="title" content="StudyBear Apps - Physics Walllah & NT (studybear.site)">
+    <meta name="description" content="Access Physics Walllah and NT directly from studybear.site. Your trusted gateway to JEE, NEET, and Board exam resources.">
+    <meta name="keywords" content="studypanda, studybee, asmultiverse, ved study, delta study, pwthor, studybear, studybear.site, Physics Walllah, NT, pw app, JEE, NEET, live lectures, no daily key generation">
     <meta name="author" content="StudyBear">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://studybear.site/apps.html">
@@ -16,15 +17,15 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://studybear.site/apps.html">
-    <meta property="og:title" content="Physics Walllah - StudyBear (studybear.site)">
-    <meta property="og:description" content="Access Physics Walllah directly from studybear.site.">
+    <meta property="og:title" content="StudyBear Apps - Physics Walllah & NT (studybear.site)">
+    <meta property="og:description" content="Access Physics Walllah and NT directly from studybear.site.">
     <meta property="og:image" content="https://studybear.site/studybear-mascot.png">
 
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://studybear.site/apps.html">
-    <meta name="twitter:title" content="Physics Walllah - StudyBear (studybear.site)">
-    <meta name="twitter:description" content="Access Physics Walllah directly from studybear.site.">
+    <meta name="twitter:title" content="StudyBear Apps - Physics Walllah & NT (studybear.site)">
+    <meta name="twitter:description" content="Access Physics Walllah and NT directly from studybear.site.">
     <meta name="twitter:image" content="https://studybear.site/studybear-mascot.png">
 
     <!-- Schema.org JSON-LD -->
@@ -230,11 +231,15 @@
             line-height: 1.6;
         }
 
-        /* ── Apps Center Display ──────────────────────────────────────── */
-        .apps-center-wrapper {
+        /* ── Apps Grid ────────────────────────────────────────────────── */
+        .apps-grid {
             width: 100%;
-            max-width: 440px;
+            max-width: 920px;
             margin-top: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 28px;
+            align-items: stretch;
         }
 
         .app-card {
@@ -333,6 +338,7 @@
             text-decoration: none;
             transition: all 0.25s ease;
             box-shadow: 0 6px 20px rgba(255, 123, 84, 0.32);
+            margin-top: auto;
         }
         .btn-launch:hover {
             background: var(--primary-hover);
@@ -341,8 +347,12 @@
         }
 
         /* ── Coming Soon Notice ───────────────────────────────────────── */
+        .coming-soon-wrapper {
+            width: 100%;
+            max-width: 920px;
+            margin-top: 28px;
+        }
         .coming-soon-banner {
-            margin-top: 24px;
             background: rgba(255, 255, 255, 0.7);
             border: 1px dashed var(--card-border);
             border-radius: var(--radius-md);
@@ -405,6 +415,7 @@
             .page-header h1 { font-size: 2.1rem; }
             .big-icon-container { width: 130px; height: 130px; border-radius: 30px; }
             .big-icon-container img { border-radius: 24px; }
+            .apps-grid { gap: 20px; }
         }
     </style>
 </head>
@@ -435,14 +446,16 @@
         <header class="page-header">
             <div class="hero-badge">
                 <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-                Featured Learning Application
+                Featured Learning Applications
             </div>
             <h1>The StudyBear <span>App Suite</span></h1>
-            <p>Access your primary study portal right from studybear.site.</p>
+            <p>Access your primary study portals right from studybear.site.</p>
         </header>
 
-        <!-- Only Physics Walllah App -->
-        <div class="apps-center-wrapper">
+        <!-- Apps Grid -->
+        <div class="apps-grid">
+
+            <!-- Physics Walllah -->
             <div class="app-card">
                 <div class="big-icon-container">
                     <img src="pw-logo.jpg" alt="Physics Walllah Mascot">
@@ -457,7 +470,25 @@
                 </a>
             </div>
 
-            <!-- More Apps Coming Soon Banner -->
+            <!-- NT -->
+            <div class="app-card">
+                <div class="big-icon-container">
+                    <img src="https://i.ibb.co/RTSNhGHc/Study-Bear-Neon-Mascot-Logo.png" alt="NT Neon Mascot Logo">
+                </div>
+                <h2 class="app-title">NT</h2>
+                <a href="https://nt.studybear.study/" target="_blank" rel="noopener noreferrer" class="btn-launch">
+                    <span>Open App</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- More Apps Coming Soon Banner -->
+        <div class="coming-soon-wrapper">
             <div class="coming-soon-banner">
                 <div class="coming-soon-icon">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
